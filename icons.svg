@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="830" height="64" viewBox="0 0 830 64"><rect x="360" y="6" width="52" height="52" rx="14" fill="#0d1117" stroke="#a855f7"/><text x="386" y="42" text-anchor="middle" font-size="24">🌐</text><rect x="430" y="6" width="52" height="52" rx="14" fill="#0d1117" stroke="#a855f7"/><text x="456" y="42" text-anchor="middle" font-size="24">✉️</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="64" viewBox="0 0 830 64">
+<g fill="none" stroke="#c084fc" stroke-width="2.2">
+<rect x="360" y="6" width="52" height="52" rx="14" fill="#0d1117"/>
+<circle cx="386" cy="32" r="14"/>
+<path d="M372 32 H400 M386 18 C378 26 378 38 386 46 C394 38 394 26 386 18"/>
+<rect x="430" y="6" width="52" height="52" rx="14" fill="#0d1117"/>
+<rect x="442" y="22" width="28" height="20" rx="3"/>
+<path d="M442 24 L456 34 L470 24"/>
+</g>
+</svg>

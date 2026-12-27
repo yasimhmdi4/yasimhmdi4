@@ -1,16 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
-<defs><filter id="g"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<g fill="none" stroke="#c084fc" stroke-width="2.4" stroke-linecap="round" filter="url(#g)">
-<path d="M18 22 L14 8 L28 16 M46 22 L50 8 L36 16"/>
-<circle cx="32" cy="26" r="15"/>
-<rect x="14" y="44" width="36" height="13" rx="2"/>
-<path d="M10 59 H54"/>
-</g>
-<circle cx="26" cy="25" r="2" fill="#e9d5ff"><animate attributeName="opacity" values="1;.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
-<circle cx="38" cy="25" r="2" fill="#e9d5ff"><animate attributeName="opacity" values="1;.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
-<g fill="#a855f7">
-<circle cx="24" cy="50" r="1.6"><animate attributeName="opacity" values="1;.2;1" dur=".7s" repeatCount="indefinite"/></circle>
-<circle cx="32" cy="50" r="1.6"><animate attributeName="opacity" values=".2;1;.2" dur=".7s" repeatCount="indefinite"/></circle>
-<circle cx="40" cy="50" r="1.6"><animate attributeName="opacity" values="1;.2;1" dur=".7s" begin=".35s" repeatCount="indefinite"/></circle>
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+<defs><filter id="g"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g filter="url(#g)">
+<path d="M24 30 L19 12 L36 22 M56 30 L61 12 L44 22" fill="#2a1245" stroke="#c084fc" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="40" cy="36" r="19" fill="#2a1245" stroke="#c084fc" stroke-width="2.5"/>
+<circle cx="33" cy="35" r="2.6" fill="#f0abfc"><animate attributeName="opacity" values="1;.25;1" dur="2.6s" repeatCount="indefinite"/></circle>
+<circle cx="47" cy="35" r="2.6" fill="#f0abfc"><animate attributeName="opacity" values="1;.25;1" dur="2.6s" repeatCount="indefinite"/></circle>
+<path d="M37 42 Q40 45 43 42" fill="none" stroke="#f0abfc" stroke-width="2" stroke-linecap="round"/>
+<circle cx="28" cy="41" r="3" fill="#f472b6" opacity=".55"/>
+<circle cx="52" cy="41" r="3" fill="#f472b6" opacity=".55"/>
+<rect x="20" y="54" width="40" height="16" rx="3" fill="#150a28" stroke="#a855f7" stroke-width="2.5"/>
+<path d="M14 74 H66" stroke="#a855f7" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="32" cy="62" r="2" fill="#c084fc"><animate attributeName="opacity" values="1;.2;1" dur=".7s" repeatCount="indefinite"/></circle>
+<circle cx="40" cy="62" r="2" fill="#c084fc"><animate attributeName="opacity" values=".2;1;.2" dur=".7s" repeatCount="indefinite"/></circle>
+<circle cx="48" cy="62" r="2" fill="#c084fc"><animate attributeName="opacity" values="1;.2;1" dur=".7s" begin=".35s" repeatCount="indefinite"/></circle>
 </g>
 </svg>
