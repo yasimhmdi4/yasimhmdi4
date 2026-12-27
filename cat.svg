@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<defs><filter id="g"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g fill="none" stroke="#c084fc" stroke-width="2.4" stroke-linecap="round" filter="url(#g)">
+<path d="M18 22 L14 8 L28 16 M46 22 L50 8 L36 16"/>
+<circle cx="32" cy="26" r="15"/>
+<rect x="14" y="44" width="36" height="13" rx="2"/>
+<path d="M10 59 H54"/>
+</g>
+<circle cx="26" cy="25" r="2" fill="#e9d5ff"><animate attributeName="opacity" values="1;.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="38" cy="25" r="2" fill="#e9d5ff"><animate attributeName="opacity" values="1;.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<g fill="#a855f7">
+<circle cx="24" cy="50" r="1.6"><animate attributeName="opacity" values="1;.2;1" dur=".7s" repeatCount="indefinite"/></circle>
+<circle cx="32" cy="50" r="1.6"><animate attributeName="opacity" values=".2;1;.2" dur=".7s" repeatCount="indefinite"/></circle>
+<circle cx="40" cy="50" r="1.6"><animate attributeName="opacity" values="1;.2;1" dur=".7s" begin=".35s" repeatCount="indefinite"/></circle>
+</g>
+</svg>
