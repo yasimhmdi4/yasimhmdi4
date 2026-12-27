@@ -1,27 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0d1117"/>
-      <stop offset="0.55" stop-color="#161b22"/>
-      <stop offset="1" stop-color="#0a1f1a"/>
+      <stop offset="0" stop-color="#0a0e14"/>
+      <stop offset="0.55" stop-color="#0d1520"/>
+      <stop offset="1" stop-color="#06231d"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#7ee8c7"/>
       <stop offset="1" stop-color="#0f766e"/>
     </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#7ee8c7" stroke-opacity="0.06"/>
+    </pattern>
   </defs>
-  <rect width="1200" height="300" fill="url(#bg)"/>
-  <g stroke="#7ee8c7" stroke-opacity="0.14">
-    <path d="M0 250 L300 150 L560 210 L860 90 L1200 160" fill="none"/>
-    <path d="M0 290 L360 190 L700 250 L1200 120" fill="none"/>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <rect x="0" y="0" width="3" height="320" fill="#7ee8c7" opacity="0.35">
+    <animate attributeName="x" values="-3;1200;-3" dur="9s" repeatCount="indefinite"/>
+  </rect>
+  <g stroke="#7ee8c7" stroke-opacity="0.22" fill="none">
+    <path d="M640 260 L800 160 L950 220 L1120 110"/>
+    <path d="M640 300 L860 210 L1050 270 L1200 180"/>
   </g>
-  <g fill="#7ee8c7" fill-opacity="0.5">
-    <circle cx="300" cy="150" r="4"/><circle cx="560" cy="210" r="4"/>
-    <circle cx="860" cy="90" r="4"/><circle cx="700" cy="250" r="3"/>
+  <g fill="#7ee8c7">
+    <circle cx="800" cy="160" r="5"><animate attributeName="r" values="4;8;4" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="950" cy="220" r="5"><animate attributeName="r" values="4;8;4" dur="2.4s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></circle>
+    <circle cx="1120" cy="110" r="5"><animate attributeName="r" values="4;8;4" dur="2.4s" begin="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="1.6s" repeatCount="indefinite"/></circle>
   </g>
-  <text x="70" y="105" font-family="Georgia, 'Times New Roman', serif" font-size="58" fill="#f0f6f3">Yasi Mohammadi</text>
-  <text x="72" y="152" font-family="Helvetica, Arial, sans-serif" font-size="24" letter-spacing="3" fill="#7ee8c7">FROM SEARCH SYSTEMS TO SECURE SYSTEMS</text>
-  <rect x="72" y="178" width="180" height="4" fill="url(#accent)"/>
-  <text x="72" y="222" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#c9d1d9">Computer Engineering · Senior SEO · Cybersecurity in progress</text>
-  <text x="72" y="252" font-family="'Courier New', monospace" font-size="16" fill="#8b949e">$ whoami --learning --building --testing</text>
+  <g font-family="'Courier New', monospace" font-size="15" fill="#7ee8c7" opacity="0.55">
+    <text x="880" y="70">01001000 01100001 01100011 01101011</text>
+    <text x="920" y="95">ssh yasi@secure-systems</text>
+    <text x="860" y="300">alert: suspicious login detected</text>
+  </g>
+  <text x="70" y="112" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#f0f6f3">Yasi Mohammadi</text>
+  <text x="72" y="160" font-family="Helvetica, Arial, sans-serif" font-size="24" letter-spacing="3" fill="#7ee8c7">FROM SEARCH SYSTEMS TO SECURE SYSTEMS</text>
+  <rect x="72" y="186" width="220" height="4" fill="url(#accent)">
+    <animate attributeName="width" values="60;340;60" dur="5s" repeatCount="indefinite"/>
+  </rect>
+  <text x="72" y="230" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#c9d1d9">Computer Engineering · Senior SEO · Cybersecurity in progress</text>
+  <text x="72" y="264" font-family="'Courier New', monospace" font-size="17" fill="#8b949e">$ whoami --learning --building --testing</text>
+  <rect x="478" y="248" width="10" height="19" fill="#7ee8c7">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
 </svg>
