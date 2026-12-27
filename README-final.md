@@ -4,7 +4,7 @@
 
 Computer Engineering student learning cybersecurity from the ground up, heading toward legal hacking and penetration testing of large systems. Senior SEO Specialist before that, 2024 to 2026, full SEO.
 
-### <img src="./tool-icon.svg" width="52"/> Core Tooling
+### <img src="./tool-icon.svg" width="34" align="center"/> Core Tooling
 
 <p align="center"><img src="./tooling.svg" width="100%"/></p>
 
