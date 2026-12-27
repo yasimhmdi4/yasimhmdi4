@@ -6,7 +6,7 @@ Computer Engineering student learning cybersecurity from the ground up, heading 
 
 ### <img src="./cat.svg" width="44"/> Core Tooling
 
-<p align="center"><img src="./tooling.svg" width="100%"/></p>
+<p align="center"><img src="https://raw.githubusercontent.com/yasimhmdi4/yasimhmdi4/5819c0b/tooling.svg" width="100%"/></p>
 
 ### Focus & Selected Work
 
