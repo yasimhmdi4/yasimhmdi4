@@ -14,8 +14,8 @@
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=yasimhmdi4&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b0616&title_color=c084fc&icon_color=a855f7&text_color=e9dcff" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasimhmdi4&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b0616&title_color=c084fc&text_color=e9dcff" alt="top languages"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yasimhmdi4&theme=material_palenight" alt="GitHub stats"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yasimhmdi4&theme=material_palenight" alt="top languages"/>
 </p>
 
 <p align="center">
