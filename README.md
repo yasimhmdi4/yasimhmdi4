@@ -1,6 +1,6 @@
 <p align="center"><img src="./banner-yasi-v2.gif" alt="Yasi" width="100%"/></p>
 
-<p align="center"><a href="https://yasimohammadi.ir" target="_blank" rel="noopener noreferrer"><img src="./icon-site.svg" width="52"/></a> <a target="_blank" rel="noopener noreferrer" href="https://mail.google.com/mail/?view=cm&fs=1&to=yasimohammadii83@gmail.com"><img src="./icon-mail.svg" width="52"/></a> <a href="https://www.linkedin.com/in/yasi-mohammadi-12462933b" target="_blank" rel="noopener noreferrer"><img src="./icon-linkedin.svg" width="52"/></a></p>
+<p align="center"><a href="https://yasimohammadi.ir" target="_blank" rel="noopener noreferrer"><img src="./icon-site.svg" width="52"/></a> <a target="_blank" rel="noopener noreferrer" href="https://mail.google.com/mail/?view=cm&fs=1&to=yasimohammadii83@gmail.com"><img src="./icon-mail.svg" width="52"/></a> <a href="https://www.linkedin.com/in/yasimohammadi" target="_blank" rel="noopener noreferrer"><img src="./icon-linkedin.svg" width="52"/></a></p>
 
 Computer Engineering student learning cybersecurity from the ground up, heading toward legal hacking and penetration testing of large systems. Senior SEO Specialist before that, 2024 to 2026, full SEO.
 
